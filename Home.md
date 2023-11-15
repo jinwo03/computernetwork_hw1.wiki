@@ -3,13 +3,13 @@ import java.io.*;
 import java.net.*;
 import java.util.*;
 
+
 public class CalcClientEx {
     public static void main(String[] args) {
         try {
-            // 파일 입력 스트림 객체 생성
             FileInputStream inner = new FileInputStream("server_info.dat");
 
-            // 파일 데이터를 저장할 배열 생성 (0으로 자동 초기화 됨)
+            파일 데이터를 저장할 배열 생성 (0으로 자동 초기화 됨)
             String OutputString = "";
             byte arr[] = new byte[16];
             while (true) {				
@@ -67,3 +67,7 @@ public class CalcClientEx {
         }
     }
 }
+
+This is a client that requires a calculation
+
+
