@@ -9,7 +9,7 @@ public class CalcClientEx {
         try {
             FileInputStream inner = new FileInputStream("server_info.dat");
 
-            파일 데이터를 저장할 배열 생성 (0으로 자동 초기화 됨)
+            //파일 데이터를 저장할 배열 생성 (0으로 자동 초기화 됨)
             String OutputString = "";
             byte arr[] = new byte[16];
             while (true) {				
