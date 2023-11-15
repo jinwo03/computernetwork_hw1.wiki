@@ -1,8 +1,19 @@
 Welcome to the computernetwork_hw1 wiki!
-import java.io.*;
-import java.net.*;
-import java.util.*;
+Sure, these Java programs create a basic client-server communication for simple arithmetic calculations.
 
+The CalcServerEx program creates a server that listens for incoming connections on port 9999. Once a client connects, it reads arithmetic expressions (such as "24 + 42") and performs the calculation, then sends back the result to the client. It uses a basic protocol where the client sends an arithmetic expression, and the server evaluates and returns the result.
+
+The CalcClientEx program reads server information from a file, connects to the server using the provided address and port, and allows users to input arithmetic expressions. It sends these expressions to the server and displays the calculated result received from the server.
+
+Both programs use sockets for communication, with the server capable of handling multiple clients concurrently using threads.
+
+In summary, the server listens for clients, performs basic arithmetic calculations, and returns the results to the connected clients, while the client connects to the server, sends arithmetic expressions, and displays the results received from the server.
+
+import java.io.*;
+
+import java.net.*;
+
+import java.util.*;
 
 public class CalcClientEx {
     public static void main(String[] args) {
